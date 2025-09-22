@@ -1,0 +1,72 @@
+/* style.css */
+
+:root{
+    --bg:#0f1724;
+    --card:#0b1220;
+    --accent:#60a5fa;
+    --muted:#94a3b8;
+  }
+  
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0}
+  body{
+    font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif;
+    background:linear-gradient(180deg,#071023 0%, #071a2b 100%);
+    color:#e6eef8;
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    gap:8px;
+    padding:10px;
+    min-height:100vh;
+  }
+  
+  /* Top bar with title and search */
+  .topbar{
+    display:flex;
+    gap:12px;
+    align-items:center;
+    justify-content:space-between;
+    max-width:1200px;
+    margin:0 auto;
+    width:100%;
+  }
+  .topbar h1{font-size:18px;margin:0}
+  .controls{display:flex;gap:8px;align-items:center}
+  .controls input{
+    padding:8px 10px;border-radius:8px;border:1px solid rgba(255,255,255,.06);background:rgba(255,255,255,.03);color:inherit;
+    min-width:220px;
+  }
+  .controls button{
+    padding:8px 10px;border-radius:8px;border:0;background:#2563eb;color:white;cursor:pointer;
+  }
+  
+  /* Map container */
+  #map{
+    width:100%;
+    height:78vh;
+    max-width:1200px;
+    margin:0 auto;
+    border-radius:10px;
+    overflow:hidden;
+    border:4px solid rgba(255,255,255,.06);
+    box-shadow:0 10px 30px rgba(2,6,23,.6);
+  }
+  
+  /* Small legend box */
+  .legend{
+    max-width:1200px;
+    margin:0 auto;
+    background:rgba(255,255,255,.03);
+    padding:10px 12px;
+    border-radius:8px;
+    font-size:14px;
+    color:var(--muted);
+  }
+  
+  /* responsive */
+  @media (max-width:640px){
+    .controls{flex-direction:column;align-items:flex-end}
+    .controls input{min-width:140px;width:100%}
+  }
+  

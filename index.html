@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>World Map</title>
+
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <h1>🌍 World Map</h1>
+    <div class="controls">
+      <input id="searchInput" placeholder="Search place (e.g. Paris)" />
+      <button id="searchBtn">Search</button>
+      <button id="clearMarkers">Clear markers</button>
+    </div>
+  </div>
+
+  <div id="map"></div>
+
+  <div class="legend">
+    <strong>Tip:</strong> Click on the map to drop a marker & see coordinates.
+  </div>
+
+  <!-- Leaflet JS -->
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+  ></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
